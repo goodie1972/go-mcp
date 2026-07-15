@@ -1,4 +1,4 @@
-module github.com/goodie1972/go-mcp
+﻿module github.com/goodie1972/go-mcp
 
 go 1.22
 
